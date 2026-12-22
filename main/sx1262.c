@@ -289,7 +289,7 @@ static esp_err_t sx1262_ops_init(const struct hardware_config_t *hw,
 
   /* ── 10. SetTxParams(14 dBm, RAMP_200US = 0x04) ── */
   {
-    uint8_t p[2] = {0x16, 0x04};
+    uint8_t p[2] = {0x0E, 0x04};
     sx1262_cmd(SX_SET_TX_PARAMS, p, 2);
   }
 
